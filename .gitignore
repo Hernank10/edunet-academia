@@ -1,21 +1,6 @@
-# Python
-__pycache__/
 *.py[cod]
-*.sqlite3
-*.log
-
-# Virtualenv
-venv/
+__pycache__/
+.venv/
+db.sqlite3
 .env
-
-# Django
-staticfiles/
-media/
-
-# OS
-.DS_Store
-
-# IDE
 .vscode/
-.idea/
-
